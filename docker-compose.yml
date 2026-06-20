@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: moustachir_dwh_db
+    environment:
+      POSTGRES_DB: moustachir_dwh
+      POSTGRES_USER: moustachir
+      POSTGRES_PASSWORD: moustachir_pwd
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U moustachir -d moustachir_dwh"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: moustachir_dwh_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: ./backend
+    container_name: moustachir_analytics_api
+    restart: always
+    environment:
+      DATABASE_URL: postgresql://moustachir:moustachir_pwd@db:5432/moustachir_dwh
+      REDIS_URL: redis://redis:6379
+      PORT: 8000
+      JWT_SECRET_KEY: supersecretkey_moustachir_analytics_2026
+      # Development: disable auth to allow access without login when true
+      DISABLE_AUTH: "false"
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    container_name: moustachir_analytics_frontend
+    restart: always
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8000/api/v1
+    depends_on:
+      - api
+
+volumes:
+  db_data:
+  redis_data:

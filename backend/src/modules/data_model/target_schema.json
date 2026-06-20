@@ -1,0 +1,16 @@
+{
+  "facts": [
+    {"name": "fact_lead", "description": "Raw and cleaned leads (one row per touch)"},
+    {"name": "fact_opportunity", "description": "Sales opportunities and outcomes"},
+    {"name": "fact_invoice", "description": "Invoicing / revenue events"},
+    {"name": "fact_project_activity", "description": "Project deliveries and throughput"}
+  ],
+  "dimensions": [
+    {"name": "dim_customer", "keys": ["customer_id"], "attrs": ["full_name","email","first_source","multi_channel"]},
+    {"name": "dim_employee", "keys": ["employee_id"], "attrs": ["canonical_name","role","team"]},
+    {"name": "dim_service", "keys": ["service_id"], "attrs": ["service_code","service_name"]},
+    {"name": "dim_channel", "keys": ["channel_id"], "attrs": ["channel_code","channel_name_fr"]},
+    {"name": "dim_time", "keys": ["date_id"], "attrs": ["date","day","week","month","year"]}
+  ],
+  "notes": "Minimal target schema to support Revenue, CAC, LTV, RFM, Churn, TTM, TRE, Health Score components. Add fields in fact tables: is_placeholder, amount_dzd, margin_dzd, cost_dzd, transaction_type, days_to_payment."
+}

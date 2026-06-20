@@ -1,0 +1,436 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==========================================
+// DIMENSION TABLES
+// ==========================================
+
+model DimDate {
+  dateId        String   @id // YYYY-MM-DD
+  fullDate      DateTime
+  year          Int
+  semester      Int
+  quarter       Int
+  quarterLabel  String // "Q1 2026"
+  month         Int
+  monthName     String
+  weekOfYear    Int
+  dayOfMonth    Int
+  dayOfWeek     Int // 1=Mon ISO
+  dayName       String
+  isWeekend     Boolean
+  isHoliday     Boolean  @default(false)
+  fiscalYear    Int
+  fiscalQuarter Int
+
+  @@map("dim_date")
+}
+
+model DimCustomer {
+  id              String   @id @default(cuid())
+  externalId      String?  @unique // from source system
+  email           String   @unique
+  emailValid      Boolean  @default(true)
+  fullName        String
+  phoneNormalized String?
+  phoneRaw        String?
+  firstSource     String // channel code
+  firstSeenAt     DateTime
+  lastSeenAt      DateTime
+  sourceCount     Int      @default(1)
+  multiChannel    Boolean  @default(false)
+  channelFlags    Json     @default("{}")
+  countryCode     String?
+  isValidContact  Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Relations
+  leads               FactLead[]
+  opportunities       FactOpportunity[]
+  invoices            FactInvoice[]
+  eventParticipations FactEventParticipation[]
+
+  @@map("dim_customer")
+}
+
+model DimDepartment {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  type      String // sales | marketing | finance | ops | hr
+  managerId String?
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  // Relations
+  employees DimEmployee[]
+
+  @@map("dim_department")
+}
+
+model DimEmployee {
+  id              String    @id @default(cuid())
+  externalId      String?   @unique
+  canonicalName   String    @unique // normalized display name
+  rawNameVariants String[] // all known spelling variants
+  email           String?
+  role            String // salesman | manager | analyst | ops
+  departmentId    String?
+  isActive        Boolean   @default(true)
+  hiredAt         DateTime?
+  scdStartDate    DateTime  @default(now())
+  scdEndDate      DateTime? // null = current record
+  isCurrent       Boolean   @default(true)
+  createdAt       DateTime  @default(now())
+
+  // Relations
+  department    DimDepartment?        @relation(fields: [departmentId], references: [id])
+  leads         FactLead[]
+  opportunities FactOpportunity[]
+  projects      FactProjectActivity[]
+  invoices      FactInvoice[]
+
+  @@map("dim_employee")
+}
+
+model DimProject {
+  id               String    @id @default(cuid())
+  externalId       String?   @unique
+  name             String
+  serviceCode      String // FK to service catalog
+  status           String // planning|active|completed|cancelled
+  plannedStartDate DateTime?
+  plannedEndDate   DateTime?
+  actualStartDate  DateTime?
+  actualEndDate    DateTime?
+  managerId        String?
+  clientId         String?
+  budgetDzd        Decimal?  @db.Decimal(15, 2)
+  isActive         Boolean   @default(true)
+  createdAt        DateTime  @default(now())
+
+  // Relations
+  activities FactProjectActivity[]
+
+  @@map("dim_project")
+}
+
+model DimEvent {
+  id          String    @id @default(cuid())
+  externalId  String?
+  name        String
+  eventType   String // salon | workshop | webinar | conference
+  theme       String?
+  city        String?
+  countryCode String    @default("DZ")
+  startDate   DateTime?
+  endDate     DateTime?
+  capacity    Int?
+  channelId   String?
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+
+  // Relations
+  participations FactEventParticipation[]
+
+  @@map("dim_event")
+}
+
+model DimCampaign {
+  id            String    @id @default(cuid())
+  externalId    String?
+  name          String
+  platform      String // meta | google | email | linkedin
+  objective     String // lead_gen | awareness | conversion
+  serviceCode   String?
+  budgetDzd     Decimal?  @db.Decimal(12, 2)
+  startDate     DateTime?
+  endDate       DateTime?
+  isActive      Boolean   @default(true)
+  dataAvailable Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+
+  // Relations
+  performances FactCampaignPerformance[]
+  leads        FactLead[]
+
+  @@map("dim_campaign")
+}
+
+model DimSourceSystem {
+  id        String   @id @default(cuid())
+  code      String   @unique // marketing_campaign|event|outbound|website|finance|crm
+  name      String
+  type      String // paid|organic|outbound|internal
+  medium    String // digital|physical|hybrid
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  // Relations
+  leads   FactLead[]
+  batches IngestionBatch[]
+
+  @@map("dim_source_system")
+}
+
+model DimService {
+  id              String   @id @default(cuid())
+  code            String   @unique
+  name            String
+  category        String // B2B|B2C|Mixed
+  targetAudience  String?
+  avgDealValueDzd Decimal? @db.Decimal(12, 2)
+  isActive        Boolean  @default(true)
+  sortOrder       Int      @default(0)
+
+  // Relations
+  leads         FactLead[]
+  opportunities FactOpportunity[]
+  invoices      FactInvoice[]
+
+  @@map("dim_service")
+}
+
+// ==========================================
+// FACT TABLES
+// ==========================================
+
+model FactLead {
+  id             String      @id @default(cuid())
+  // Dimension FKs
+  customerId     String?
+  customer       DimCustomer? @relation(fields: [customerId], references: [id])
+  sourceSystemId String
+  sourceSystem   DimSourceSystem @relation(fields: [sourceSystemId], references: [id])
+  serviceId      String?
+  service        DimService? @relation(fields: [serviceId], references: [id])
+  employeeId     String?
+  employee       DimEmployee? @relation(fields: [employeeId], references: [id])
+  campaignId     String?
+  campaign       DimCampaign? @relation(fields: [campaignId], references: [id])
+  dateId         String
+  // Degenerate dimensions
+  projectName    String?
+  companyName    String?
+  projectStage   String? // idea_only|founding|existing|seeking_funding
+  sectorCode     String?
+  workshopCode   String?
+  leadDate       DateTime
+  // Quality flags
+  emailValid     Boolean     @default(true)
+  phoneValid     Boolean     @default(false)
+  hasSalesman    Boolean     @default(false)
+  isCrossSourceDup Boolean   @default(false)
+  isInternalDup  Boolean     @default(false)
+  // Measures
+  leadCount      Int         @default(1)
+  // Audit
+  batchId        String
+  batch          IngestionBatch @relation(fields: [batchId], references: [id])
+  createdAt      DateTime    @default(now())
+
+  @@map("fact_lead")
+}
+
+model FactOpportunity {
+  id             String          @id @default(cuid())
+  customerId     String?
+  customer       DimCustomer?    @relation(fields: [customerId], references: [id])
+  employeeId     String?
+  employee       DimEmployee?    @relation(fields: [employeeId], references: [id])
+  serviceId      String?
+  service        DimService?     @relation(fields: [serviceId], references: [id])
+  dateId         String
+  fromStatus     String // new|contacted|qualified|proposal|won|lost
+  toStatus       String
+  daysInStage    Int?
+  totalCycleDays Int?
+  dealValueDzd   Decimal?        @db.Decimal(15, 2)
+  isWon          Boolean         @default(false)
+  isLost         Boolean         @default(false)
+  lossReason     String?
+  isPlaceholder  Boolean         @default(true)
+  batchId        String?
+  batch          IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt      DateTime        @default(now())
+
+  @@map("fact_opportunity")
+}
+
+model FactInvoice {
+  id            String          @id @default(cuid())
+  customerId    String?
+  customer      DimCustomer?    @relation(fields: [customerId], references: [id])
+  serviceId     String?
+  service       DimService?     @relation(fields: [serviceId], references: [id])
+  employeeId    String?
+  employee      DimEmployee?    @relation(fields: [employeeId], references: [id])
+  dateId        String
+  invoiceNumber String          @unique
+  amountDzd     Decimal         @db.Decimal(15, 2)
+  costDzd       Decimal         @db.Decimal(15, 2) @default(0)
+  marginDzd     Decimal         @db.Decimal(15, 2) @default(0)
+  marginPct     Decimal?        @db.Decimal(6, 4)
+  paymentStatus String          @default("pending") // paid|pending|overdue|cancelled
+  dueDate       DateTime?
+  paidAt        DateTime?
+  daysToPayment Int?
+  isPlaceholder Boolean         @default(true)
+  batchId       String?
+  batch         IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt     DateTime        @default(now())
+
+  // Relations
+  payments FactPayment[]
+
+  @@map("fact_invoice")
+}
+
+model FactPayment {
+  id              String       @id @default(cuid())
+  invoiceId       String?
+  invoice         FactInvoice? @relation(fields: [invoiceId], references: [id])
+  customerId      String?
+  dateId          String
+  amountDzd       Decimal      @db.Decimal(15, 2)
+  paymentMethod   String? // bank|cash|transfer|cheque
+  referenceNumber String?
+  isPlaceholder   Boolean      @default(true)
+  batchId         String?
+  batch           IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt       DateTime     @default(now())
+
+  @@map("fact_payment")
+}
+
+model FactEventParticipation {
+  id                  String          @id @default(cuid())
+  customerId          String?
+  customer            DimCustomer?    @relation(fields: [customerId], references: [id])
+  eventId             String
+  event               DimEvent        @relation(fields: [eventId], references: [id])
+  serviceId           String?
+  dateId              String
+  projectStage        String?
+  projectNameProvided Boolean         @default(false)
+  checkedIn           Boolean         @default(false)
+  checkinMethod       String? // qr_code|manual
+  followedUp          Boolean         @default(false)
+  convertedToClient   Boolean         @default(false)
+  batchId             String?
+  batch               IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt           DateTime        @default(now())
+
+  @@map("fact_event_participation")
+}
+
+model FactCampaignPerformance {
+  id             String          @id @default(cuid())
+  campaignId     String
+  campaign       DimCampaign     @relation(fields: [campaignId], references: [id])
+  dateId         String
+  impressions    Int?
+  clicks         Int?
+  leads          Int?
+  costDzd        Decimal?        @db.Decimal(12, 2)
+  cpl            Decimal?        @db.Decimal(10, 2) // cost per lead
+  ctr            Decimal?        @db.Decimal(6, 4) // click-through rate
+  conversionRate Decimal?        @db.Decimal(6, 4)
+  isPlaceholder  Boolean         @default(true)
+  batchId        String?
+  batch          IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt      DateTime        @default(now())
+
+  @@map("fact_campaign_performance")
+}
+
+model FactProjectActivity {
+  id                String          @id @default(cuid())
+  projectId         String
+  project           DimProject      @relation(fields: [projectId], references: [id])
+  employeeId        String?
+  employee          DimEmployee?    @relation(fields: [employeeId], references: [id])
+  dateId            String
+  activityType      String // start|milestone|delivery|review
+  plannedEndDate    DateTime?
+  actualEndDate     DateTime?
+  delayDays         Int?
+  completionPct     Decimal?        @db.Decimal(5, 2)
+  satisfactionScore Decimal?        @db.Decimal(3, 2)
+  isOnTime          Boolean?
+  isDelivered       Boolean         @default(false)
+  isPlaceholder     Boolean         @default(true)
+  batchId           String?
+  batch             IngestionBatch? @relation(fields: [batchId], references: [id])
+  createdAt         DateTime        @default(now())
+
+  @@map("fact_project_activity")
+}
+
+// ==========================================
+// OPERATIONAL TABLES
+// ==========================================
+
+model IngestionBatch {
+  id                String          @id @default(cuid())
+  filename          String
+  sourceSystemId    String
+  sourceSystem      DimSourceSystem @relation(fields: [sourceSystemId], references: [id])
+  uploadedBy        String // user id
+  status            String // processing|success|partial|failed
+  rowCountRaw       Int             @default(0)
+  rowCountCleaned   Int             @default(0)
+  rowCountRejected  Int             @default(0)
+  rowCountDuplicate Int             @default(0)
+  errorDetails      Json            @default("[]")
+  processingMs      Int?
+  startedAt         DateTime        @default(now())
+  completedAt       DateTime?
+  createdAt         DateTime        @default(now())
+
+  // Relations
+  leads               FactLead[]
+  opportunities       FactOpportunity[]
+  invoices            FactInvoice[]
+  eventParticipations FactEventParticipation[]
+  payments            FactPayment[]
+  campaignPerformances FactCampaignPerformance[]
+  projectActivities   FactProjectActivity[]
+
+  @@map("ingestion_batch")
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         String    @default("analyst") // admin|manager|analyst|salesman|viewer
+  departmentId String?
+  isActive     Boolean   @default(true)
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@map("users")
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String
+  action     String // login|logout|ingest|export|config_change
+  resource   String // batch|dashboard|kpi|user
+  resourceId String?
+  metadata   Json     @default("{}")
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  @@map("audit_log")
+}
