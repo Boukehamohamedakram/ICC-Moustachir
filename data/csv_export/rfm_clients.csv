@@ -1,0 +1,85 @@
+﻿client_id,full_name,recence_jours,frequence_missions,montant_dzd,score_R,score_F,score_M,score_RFM,segment_rfm,ltv_estime,statut_client
+CLI001,Abdellah saidi,356,3,134000,2,3,4,9,Standard,412163,Actif
+CLI002,Beldjilali smail,441,5,85000,1,4,3,8,Standard,351757,Actif
+CLI003,Younes khiat,349,8,75000,2,5,3,10,Fidèles,627507,Inactif
+CLI004,Hamou habbaaina,327,8,172000,2,5,4,11,Fidèles,1535902,Inactif
+CLI005,Nasreddine malki,13,2,21000,5,2,1,8,Standard,420000,Actif
+CLI006,Adel meftah,480,2,214000,1,2,5,8,Standard,325458,Actif
+CLI007,Siad Lina,117,3,166000,4,3,4,11,Fidèles,1553590,Actif
+CLI008,Kourde,151,8,53000,3,5,2,10,Fidèles,1024901,Actif
+CLI009,Mekharef sinor,323,7,76000,2,5,3,10,Fidèles,601176,Actif
+CLI010,Dellel Abdelaziz,447,5,24000,1,4,1,6,À risque,97987,Inactif
+CLI011,Academy aya,195,2,164000,3,2,4,9,Standard,613949,Actif
+CLI012,.....,276,1,56000,2,1,2,5,À risque,74058,Perdu
+CLI013,....,155,3,89000,3,3,3,9,Standard,628742,Inactif
+CLI014,Rahil mecheroubi,379,7,69000,1,5,2,8,Standard,465158,Actif
+CLI015,Nadja said,63,3,45000,4,3,2,9,Standard,782143,Actif
+CLI016,Seghilani Mehdi,324,7,80000,2,5,3,10,Fidèles,630864,Actif
+CLI017,Faycel,137,5,147000,3,4,4,11,Fidèles,1958212,Actif
+CLI018,Benghezal hakim,380,4,166000,1,4,4,9,Standard,637789,Actif
+CLI019,Lyes bensalah,362,2,151000,2,2,4,8,Standard,304503,Actif
+CLI020,Abdelouahab,120,2,56000,3,2,2,7,Standard,340667,Actif
+CLI021,Djamel,52,1,35000,5,1,1,7,Standard,245673,Actif
+CLI022,BEN FENATKI Nawel,327,1,144000,2,1,4,7,Standard,160734,Actif
+CLI023,Moali kahina,338,6,216000,2,5,5,12,Fidèles,1399527,Actif
+CLI024,MELOUANI Redha,353,5,39000,2,4,1,7,Standard,201629,Actif
+CLI025,Chaabani Mohamed Ali,174,7,131000,3,5,4,12,Fidèles,1923592,Actif
+CLI026,Slama Amine,283,6,184000,2,5,4,11,Fidèles,1423887,Actif
+CLI027,Meriem louriachi,50,8,49000,5,5,2,12,Fidèles,2861600,Actif
+CLI028,Sadek aya,144,1,17000,3,1,1,5,À risque,43090,Actif
+CLI029,Adrouche,340,4,54000,2,4,2,8,Standard,231882,Actif
+CLI030,Lahcene Djamel,106,3,41000,4,3,2,9,Standard,423538,Inactif
+CLI031,سالم عبد الروؤف,107,1,141000,4,1,4,9,Standard,480981,Inactif
+CLI032,Ahmed Chereti,107,4,56000,4,4,2,10,Fidèles,764112,Actif
+CLI033,DEUX FRÈRES,107,1,125000,4,1,4,9,Standard,426402,Actif
+CLI034,????? ??????,106,4,147000,4,4,4,12,Fidèles,2024717,Actif
+CLI035,abdelhamid,103,3,69000,4,3,2,9,Standard,733544,Actif
+CLI036,Abdelhalim Meghriche,103,4,127000,4,4,4,12,Fidèles,1800194,Perdu
+CLI037,حوحو حمادي,104,2,124000,4,2,4,10,Fidèles,870385,Actif
+CLI038,Brahim Abderrahmane,104,2,55000,4,2,2,8,Standard,386058,Actif
+CLI039,Boumaza,119,3,62000,4,3,2,9,Standard,570504,Actif
+CLI040,Djamale Eddine,119,2,123000,4,2,4,10,Fidèles,754538,Actif
+CLI041,Achourbelaout,119,1,97000,4,1,3,8,Standard,297521,Inactif
+CLI042,Rajab,120,2,137000,3,2,4,9,Standard,833417,Actif
+CLI043,Oum,120,3,37000,3,3,1,7,Standard,337625,Actif
+CLI044,Zeghba,120,1,98000,3,1,3,7,Standard,298083,Actif
+CLI045,Guemmou,121,3,32000,3,3,1,7,Standard,289587,Actif
+CLI046,حسين عاشوري,121,1,97000,3,1,3,7,Standard,292603,Actif
+CLI047,Ahmed,121,4,40000,3,4,2,9,Standard,482645,Actif
+CLI048,Said,121,1,113000,3,1,3,7,Standard,340868,Actif
+CLI049,Cherif,121,4,37000,3,4,1,8,Standard,446446,Actif
+CLI050,عبدالله,121,3,102000,3,3,3,9,Standard,923058,Perdu
+CLI051,محمد,121,4,64000,3,4,2,9,Standard,772231,Actif
+CLI052,Djilali,121,2,148000,3,2,4,9,Standard,892893,Actif
+CLI053,Toufik,122,4,148000,3,4,4,11,Fidèles,1771148,Actif
+CLI054,Baya,123,3,79000,3,3,3,9,Standard,703293,Actif
+CLI055,Djillali,123,3,36000,3,3,1,7,Standard,320488,Actif
+CLI056,تاج الدين,120,4,129000,3,4,4,11,Fidèles,1569500,Actif
+CLI057,Badaoui Fa,120,4,85000,3,4,3,10,Fidèles,1034167,Actif
+CLI058,Hemama Djerdi,120,2,121000,3,2,4,9,Standard,736083,Actif
+CLI059,Hichem Bouali,120,4,70000,3,4,3,10,Fidèles,851667,Actif
+CLI060,hichem,120,1,46000,3,1,2,6,À risque,139917,Actif
+CLI061,Hamsi Smail,120,1,41000,3,1,2,6,À risque,124708,Actif
+CLI062,Mestoui Yacine,120,1,67000,3,1,2,6,À risque,203792,Inactif
+CLI063,Memiche reda,121,2,117000,3,2,3,8,Standard,705868,Actif
+CLI064,Ome Fateh,121,2,85000,3,2,3,8,Standard,512810,Actif
+CLI065,Benmohkar Hame,121,4,106000,3,4,3,10,Fidèles,1279008,Actif
+CLI066,Hamoud Boualem?,121,3,137000,3,3,4,10,Fidèles,1239793,Inactif
+CLI067,أم محمد,121,2,68000,3,2,2,7,Standard,410248,Perdu
+CLI068,Bettayeb Abdelkader,122,4,70000,3,4,3,10,Fidèles,837705,Actif
+CLI069,Touni Talbi,122,4,65000,3,4,2,9,Standard,777869,Actif
+CLI070,Hadjab Mohamed,122,2,117000,3,2,3,8,Standard,700082,Actif
+CLI071,saadi salim,122,3,136000,3,3,4,10,Fidèles,1220656,Inactif
+CLI072,Nawel Miadi,122,3,60000,3,3,2,8,Standard,538525,Actif
+CLI073,Ben El Kaid,123,4,104000,3,4,3,10,Fidèles,1234472,Actif
+CLI074,Papito Kada Ameur,123,3,119000,3,3,3,9,Standard,1059390,Actif
+CLI075,ouassini kerdouci,123,3,51000,3,3,2,8,Standard,454024,Actif
+CLI076,Khadidja Nouar,123,3,131000,3,3,4,10,Fidèles,1166220,Actif
+CLI077,السلام عليكم,123,2,87000,3,2,3,8,Standard,516341,Actif
+CLI078,Aouina Mohamed,123,3,33000,3,3,1,7,Standard,293780,Actif
+CLI079,Rekia Atig,123,2,74000,3,2,3,8,Standard,439187,Actif
+CLI080,ابو يحي,123,1,86000,3,1,3,7,Standard,255203,Actif
+CLI081,خديجة الحاج عيسى,126,1,32000,3,1,1,5,À risque,92698,Actif
+CLI082,Ahmed Toumia,126,2,96000,3,2,3,8,Standard,556190,Actif
+CLI083,Makhloufi Makhloufi,127,4,110000,3,4,3,10,Fidèles,1264567,Actif
+CLI084,Mahamed HK,127,2,87000,3,2,3,8,Standard,500079,Actif

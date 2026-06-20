@@ -1,0 +1,271 @@
+﻿mission_id,client_id,full_name_client,service,date_demarrage,date_livraison_prevue,date_livraison_reelle,ttm_jours,flag_delai,score_satisfaction,statut_mission,montant_mission_dzd,tre,tre_zone
+MIS0001,CLI001,Abdellah saidi,Moustachir com,2025-07-02,2025-08-13,2025-08-14,43,0,3.2,Clôturée,44667,0.413,Critique
+MIS0002,CLI001,Abdellah saidi,Moustachir com,2025-08-16,2025-09-08,2025-09-21,36,0,2.8,Clôturée,44667,0.393,Critique
+MIS0003,CLI001,Abdellah saidi,Moustachir com,2025-10-05,2025-12-27,2025-12-27,83,1,3.4,Clôturée,44667,0.723,Bon
+MIS0004,CLI002,Beldjilali smail,Idarati,2025-03-23,2025-06-04,2025-06-04,73,1,3.2,Clôturée,17000,0.696,Moyen
+MIS0005,CLI002,Beldjilali smail,Idarati,2025-05-28,2025-08-13,2025-08-24,88,0,4.9,Clôturée,17000,0.481,Critique
+MIS0006,CLI002,Beldjilali smail,Idarati,2025-06-25,2025-08-28,2025-09-11,78,0,3.5,Clôturée,17000,0.411,Critique
+MIS0007,CLI002,Beldjilali smail,Idarati,2025-08-02,2025-09-30,2025-10-06,65,0,4.6,Clôturée,17000,0.466,Critique
+MIS0008,CLI002,Beldjilali smail,Idarati,2025-10-02,2025-11-08,2025-11-24,53,0,4.3,Clôturée,17000,0.451,Critique
+MIS0009,CLI003,Younes khiat,Moustachir com,2025-06-26,2025-09-24,2025-09-24,90,1,4.2,Clôturée,9375,0.698,Moyen
+MIS0010,CLI003,Younes khiat,Moustachir com,2025-08-11,2025-09-10,2025-09-12,32,0,3.3,Clôturée,9375,0.353,Critique
+MIS0011,CLI003,Younes khiat,Moustachir com,2025-09-20,2025-11-21,2025-12-08,79,0,2.9,Clôturée,9375,0.333,Critique
+MIS0012,CLI003,Younes khiat,Moustachir com,2025-11-11,2026-01-18,2026-02-01,82,0,2.8,Clôturée,9375,0.328,Critique
+MIS0013,CLI003,Younes khiat,Moustachir com,2025-12-26,2026-03-05,2026-03-05,69,1,3.7,Clôturée,9375,0.673,Moyen
+MIS0014,CLI003,Younes khiat,Moustachir com,2026-02-14,2026-03-23,2026-04-04,49,0,2.9,Clôturée,9375,0.333,Critique
+MIS0015,CLI003,Younes khiat,Moustachir com,2026-03-23,2026-04-24,2026-04-24,32,1,3.3,Clôturée,9375,0.653,Moyen
+MIS0016,CLI003,Younes khiat,Moustachir com,2026-05-12,2026-06-02,2026-06-08,27,0,4.9,En cours,9375,0.433,Critique
+MIS0017,CLI004,Hamou habbaaina,Moustachir rentabilité,2025-07-24,2025-08-25,2025-08-26,33,0,4.5,Clôturée,21500,0.572,Moyen
+MIS0018,CLI004,Hamou habbaaina,Moustachir rentabilité,2025-09-22,2025-12-17,2025-12-28,97,0,4.1,Clôturée,21500,0.552,Moyen
+MIS0019,CLI004,Hamou habbaaina,Moustachir rentabilité,2025-10-20,2026-01-05,2026-01-13,85,0,4.3,Clôturée,21500,0.562,Moyen
+MIS0020,CLI004,Hamou habbaaina,Moustachir rentabilité,2025-12-05,2026-02-20,2026-02-20,77,1,2.7,Clôturée,21500,0.782,Bon
+MIS0021,CLI004,Hamou habbaaina,Moustachir rentabilité,2026-01-05,2026-02-17,2026-02-21,47,0,2.6,Clôturée,21500,0.477,Critique
+MIS0022,CLI004,Hamou habbaaina,Moustachir rentabilité,2026-02-26,2026-05-20,2026-05-24,87,0,2.9,Clôturée,21500,0.492,Critique
+MIS0023,CLI004,Hamou habbaaina,Moustachir rentabilité,2026-04-19,2026-07-15,2026-08-02,105,0,4.4,En cours,21500,0.567,Moyen
+MIS0024,CLI004,Hamou habbaaina,Moustachir rentabilité,2026-06-04,2026-08-28,2026-09-08,96,0,2.8,En cours,21500,0.487,Critique
+MIS0025,CLI005,Nasreddine malki,Moustachir academy,2026-05-22,2026-07-10,2026-07-29,68,0,3.9,En cours,10500,0.335,Critique
+MIS0026,CLI005,Nasreddine malki,Moustachir academy,2026-07-14,2026-10-06,2026-10-25,103,0,2.6,En cours,10500,0.27,Critique
+MIS0027,CLI006,Adel meftah,Moustachir consulting,2025-03-01,2025-05-11,2025-05-23,83,0,3.0,Clôturée,107000,0.567,Moyen
+MIS0028,CLI006,Adel meftah,Moustachir consulting,2025-04-05,2025-05-03,2025-05-21,46,0,4.6,Clôturée,107000,0.647,Moyen
+MIS0029,CLI007,Siad Lina,Moustachir com,2026-02-28,2026-04-15,2026-04-19,50,0,4.7,Clôturée,55333,0.555,Moyen
+MIS0030,CLI007,Siad Lina,Moustachir com,2026-03-22,2026-06-02,2026-06-05,75,0,3.4,En cours,55333,0.49,Critique
+MIS0031,CLI007,Siad Lina,Moustachir com,2026-05-31,2026-06-26,2026-07-05,35,0,4.7,En cours,55333,0.555,Moyen
+MIS0032,CLI008,Kourde,Moustachir com,2026-01-04,2026-02-18,2026-02-19,46,0,4.5,Clôturée,6625,0.392,Critique
+MIS0033,CLI008,Kourde,Moustachir com,2026-03-05,2026-05-03,2026-05-20,76,0,4.0,Clôturée,6625,0.367,Critique
+MIS0034,CLI008,Kourde,Moustachir com,2026-04-14,2026-05-20,2026-06-03,50,0,2.8,En cours,6625,0.307,Critique
+MIS0035,CLI008,Kourde,Moustachir com,2026-05-22,2026-07-02,2026-07-22,61,0,2.6,En cours,6625,0.297,Critique
+MIS0036,CLI008,Kourde,Moustachir com,2026-07-11,2026-10-02,2026-10-05,86,0,4.0,En cours,6625,0.367,Critique
+MIS0037,CLI008,Kourde,Moustachir com,2026-08-19,2026-10-14,2026-10-31,73,0,3.2,En cours,6625,0.327,Critique
+MIS0038,CLI008,Kourde,Moustachir com,2026-10-16,2026-12-04,2026-12-15,60,0,5.0,En cours,6625,0.417,Critique
+MIS0039,CLI008,Kourde,Moustachir com,2026-12-03,2026-12-30,2026-12-30,27,1,4.9,En cours,6625,0.712,Bon
+MIS0040,CLI009,Mekharef sinor,Idarati,2025-08-07,2025-10-13,2025-10-13,67,1,5.0,Clôturée,10857,0.747,Bon
+MIS0041,CLI009,Mekharef sinor,Idarati,2025-09-23,2025-10-24,2025-11-10,48,0,4.7,Clôturée,10857,0.432,Critique
+MIS0042,CLI009,Mekharef sinor,Idarati,2025-10-18,2025-11-20,2025-12-07,50,0,3.3,Clôturée,10857,0.362,Critique
+MIS0043,CLI009,Mekharef sinor,Idarati,2025-12-02,2026-02-05,2026-02-15,75,0,2.9,Clôturée,10857,0.342,Critique
+MIS0044,CLI009,Mekharef sinor,Idarati,2026-01-29,2026-03-19,2026-04-03,64,0,3.5,Clôturée,10857,0.372,Critique
+MIS0045,CLI009,Mekharef sinor,Idarati,2026-03-09,2026-04-02,2026-04-17,39,0,4.5,Clôturée,10857,0.422,Critique
+MIS0046,CLI009,Mekharef sinor,Idarati,2026-05-03,2026-05-29,2026-06-05,33,0,3.8,En cours,10857,0.387,Critique
+MIS0047,CLI010,Dellel Abdelaziz,Moustachir academy,2025-03-19,2025-05-20,2025-05-29,71,0,4.9,Clôturée,4800,0.389,Critique
+MIS0048,CLI010,Dellel Abdelaziz,Moustachir academy,2025-05-05,2025-08-02,2025-08-02,89,1,4.7,Clôturée,4800,0.679,Moyen
+MIS0049,CLI010,Dellel Abdelaziz,Moustachir academy,2025-07-06,2025-08-01,2025-08-19,44,0,4.9,Clôturée,4800,0.389,Critique
+MIS0050,CLI010,Dellel Abdelaziz,Moustachir academy,2025-08-13,2025-10-12,2025-10-12,60,1,4.5,Clôturée,4800,0.669,Moyen
+MIS0051,CLI010,Dellel Abdelaziz,Moustachir academy,2025-09-19,2025-10-31,2025-11-08,50,0,4.6,Clôturée,4800,0.374,Critique
+MIS0052,CLI011,Academy aya,Moustachir rentabilité,2025-12-03,2026-01-21,2026-01-26,54,0,4.6,Clôturée,82000,0.498,Critique
+MIS0053,CLI011,Academy aya,Moustachir rentabilité,2026-01-12,2026-04-07,2026-04-20,98,0,2.8,Clôturée,82000,0.408,Critique
+MIS0054,CLI012,.....,Moustachir academy,2025-09-25,2025-12-11,2025-12-31,97,0,3.4,Clôturée,56000,0.324,Critique
+MIS0055,CLI013,....,Moustachir com,2026-01-18,2026-02-08,2026-02-08,21,1,2.7,Clôturée,29667,0.622,Moyen
+MIS0056,CLI013,....,Moustachir com,2026-03-08,2026-05-20,2026-05-20,73,1,2.8,Clôturée,29667,0.627,Moyen
+MIS0057,CLI013,....,Moustachir com,2026-04-24,2026-05-29,2026-06-07,44,0,3.6,En cours,29667,0.367,Critique
+MIS0058,CLI014,Rahil mecheroubi,Moustachir com,2025-06-17,2025-08-25,2025-08-26,70,0,5.0,Clôturée,9857,0.499,Critique
+MIS0059,CLI014,Rahil mecheroubi,Moustachir com,2025-07-31,2025-08-31,2025-09-15,46,0,3.3,Clôturée,9857,0.414,Critique
+MIS0060,CLI014,Rahil mecheroubi,Moustachir com,2025-09-12,2025-11-01,2025-11-01,50,1,4.1,Clôturée,9857,0.754,Bon
+MIS0061,CLI014,Rahil mecheroubi,Moustachir com,2025-10-08,2025-11-02,2025-11-08,31,0,4.2,Clôturée,9857,0.459,Critique
+MIS0062,CLI014,Rahil mecheroubi,Moustachir com,2025-12-04,2026-01-09,2026-01-09,36,1,3.5,Clôturée,9857,0.724,Bon
+MIS0063,CLI014,Rahil mecheroubi,Moustachir com,2026-01-07,2026-02-20,2026-02-28,52,0,4.1,Clôturée,9857,0.454,Critique
+MIS0064,CLI014,Rahil mecheroubi,Moustachir com,2026-03-06,2026-04-02,2026-04-02,27,1,3.0,Clôturée,9857,0.699,Moyen
+MIS0065,CLI015,Nadja said,Moustachir academy,2026-04-01,2026-05-02,2026-05-15,44,0,3.1,Clôturée,15000,0.291,Critique
+MIS0066,CLI015,Nadja said,Moustachir academy,2026-06-04,2026-08-14,2026-08-14,71,1,2.5,En cours,15000,0.561,Moyen
+MIS0067,CLI015,Nadja said,Moustachir academy,2026-07-08,2026-08-07,2026-08-15,38,0,4.2,En cours,15000,0.346,Critique
+MIS0068,CLI016,Seghilani Mehdi,Idarati,2025-07-27,2025-08-20,2025-08-22,26,0,3.5,Clôturée,11429,0.362,Critique
+MIS0069,CLI016,Seghilani Mehdi,Idarati,2025-09-18,2025-10-16,2025-10-16,28,1,3.3,Clôturée,11429,0.652,Moyen
+MIS0070,CLI016,Seghilani Mehdi,Idarati,2025-11-07,2025-12-30,2025-12-30,53,1,3.5,Clôturée,11429,0.662,Moyen
+MIS0071,CLI016,Seghilani Mehdi,Idarati,2025-12-20,2026-01-21,2026-02-05,47,0,5.0,Clôturée,11429,0.437,Critique
+MIS0072,CLI016,Seghilani Mehdi,Idarati,2026-01-12,2026-02-04,2026-02-15,34,0,3.9,Clôturée,11429,0.382,Critique
+MIS0073,CLI016,Seghilani Mehdi,Idarati,2026-03-13,2026-04-18,2026-04-27,45,0,3.4,Clôturée,11429,0.357,Critique
+MIS0074,CLI016,Seghilani Mehdi,Idarati,2026-04-14,2026-05-18,2026-05-26,42,0,4.0,Clôturée,11429,0.387,Critique
+MIS0075,CLI017,Faycel,Moustachir consulting,2026-01-29,2026-03-12,2026-03-12,42,1,4.7,Clôturée,29400,0.804,Bon
+MIS0076,CLI017,Faycel,Moustachir consulting,2026-03-05,2026-04-04,2026-04-17,43,0,4.3,Clôturée,29400,0.484,Critique
+MIS0077,CLI017,Faycel,Moustachir consulting,2026-04-26,2026-07-04,2026-07-09,74,0,4.5,En cours,29400,0.494,Critique
+MIS0078,CLI017,Faycel,Moustachir consulting,2026-06-06,2026-07-26,2026-08-10,65,0,2.7,En cours,29400,0.404,Critique
+MIS0079,CLI017,Faycel,Moustachir consulting,2026-07-31,2026-09-20,2026-10-09,70,0,4.9,En cours,29400,0.514,Moyen
+MIS0080,CLI018,Benghezal hakim,Moustachir consulting,2025-05-17,2025-07-09,2025-07-10,54,0,3.8,Clôturée,41500,0.538,Moyen
+MIS0081,CLI018,Benghezal hakim,Moustachir consulting,2025-07-17,2025-08-25,2025-09-12,57,0,3.5,Clôturée,41500,0.523,Moyen
+MIS0082,CLI018,Benghezal hakim,Moustachir consulting,2025-09-04,2025-09-25,2025-10-15,41,0,4.7,Clôturée,41500,0.583,Moyen
+MIS0083,CLI018,Benghezal hakim,Moustachir consulting,2025-10-29,2025-12-13,2025-12-23,55,0,3.5,Clôturée,41500,0.523,Moyen
+MIS0084,CLI019,Lyes bensalah,Moustachir com,2025-06-11,2025-08-28,2025-09-12,93,0,4.0,Clôturée,75500,0.498,Critique
+MIS0085,CLI019,Lyes bensalah,Moustachir com,2025-08-04,2025-08-20,2025-08-26,22,0,4.8,Clôturée,75500,0.538,Moyen
+MIS0086,CLI020,Abdelouahab,Moustachir academy,2026-02-05,2026-04-10,2026-04-23,77,0,3.6,Clôturée,28000,0.348,Critique
+MIS0087,CLI020,Abdelouahab,Moustachir academy,2026-04-04,2026-05-11,2026-05-30,56,0,3.7,Clôturée,28000,0.353,Critique
+MIS0088,CLI021,Djamel,Idarati,2026-05-04,2026-05-28,2026-05-28,24,1,4.0,Clôturée,35000,0.61,Moyen
+MIS0089,CLI022,BEN FENATKI Nawel,Moustachir rentabilité,2025-07-09,2025-08-26,2025-08-27,49,0,2.6,Clôturée,144000,0.395,Critique
+MIS0090,CLI023,Moali kahina,Moustachir consulting,2025-06-29,2025-09-02,2025-09-13,76,0,3.2,Clôturée,36000,0.547,Moyen
+MIS0091,CLI023,Moali kahina,Moustachir consulting,2025-09-03,2025-11-21,2025-12-10,98,0,3.5,Clôturée,36000,0.562,Moyen
+MIS0092,CLI023,Moali kahina,Moustachir consulting,2025-10-18,2025-12-23,2025-12-23,66,1,4.1,Clôturée,36000,0.892,Excellent
+MIS0093,CLI023,Moali kahina,Moustachir consulting,2025-11-27,2025-12-31,2026-01-03,37,0,2.7,Clôturée,36000,0.522,Moyen
+MIS0094,CLI023,Moali kahina,Moustachir consulting,2025-12-27,2026-03-17,2026-03-18,81,0,4.9,Clôturée,36000,0.632,Moyen
+MIS0095,CLI023,Moali kahina,Moustachir consulting,2026-02-12,2026-05-06,2026-05-11,88,0,3.5,Clôturée,36000,0.562,Moyen
+MIS0096,CLI024,MELOUANI Redha,Moustachir academy,2025-07-03,2025-07-26,2025-07-30,27,0,4.2,Clôturée,7800,0.401,Critique
+MIS0097,CLI024,MELOUANI Redha,Moustachir academy,2025-08-20,2025-10-04,2025-10-04,45,1,3.1,Clôturée,7800,0.646,Moyen
+MIS0098,CLI024,MELOUANI Redha,Moustachir academy,2025-10-10,2025-12-19,2025-12-19,70,1,3.6,Clôturée,7800,0.671,Moyen
+MIS0099,CLI024,MELOUANI Redha,Moustachir academy,2025-11-14,2025-12-06,2025-12-10,26,0,4.2,Clôturée,7800,0.401,Critique
+MIS0100,CLI024,MELOUANI Redha,Moustachir academy,2025-12-31,2026-02-06,2026-02-06,37,1,2.5,Clôturée,7800,0.616,Moyen
+MIS0101,CLI025,Chaabani Mohamed Ali,Moustachir com,2025-12-13,2025-12-29,2025-12-29,16,1,3.7,Clôturée,18714,0.766,Bon
+MIS0102,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-02-03,2026-04-25,2026-05-06,92,0,4.5,Clôturée,18714,0.506,Moyen
+MIS0103,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-04-01,2026-05-19,2026-05-19,48,1,3.4,Clôturée,18714,0.751,Bon
+MIS0104,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-05-16,2026-07-04,2026-07-22,67,0,4.7,En cours,18714,0.516,Moyen
+MIS0105,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-07-01,2026-07-19,2026-07-24,23,0,4.5,En cours,18714,0.506,Moyen
+MIS0106,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-07-30,2026-10-20,2026-10-20,82,1,3.2,En cours,18714,0.741,Bon
+MIS0107,CLI025,Chaabani Mohamed Ali,Moustachir com,2026-09-23,2026-10-17,2026-10-27,34,0,3.6,En cours,18714,0.461,Critique
+MIS0108,CLI026,Slama Amine,Moustachir rentabilité,2025-09-02,2025-09-24,2025-10-04,32,0,4.6,Clôturée,30667,0.568,Moyen
+MIS0109,CLI026,Slama Amine,Moustachir rentabilité,2025-10-11,2025-12-12,2025-12-12,62,1,3.1,Clôturée,30667,0.793,Bon
+MIS0110,CLI026,Slama Amine,Moustachir rentabilité,2025-11-23,2026-02-19,2026-03-07,104,0,4.3,Clôturée,30667,0.553,Moyen
+MIS0111,CLI026,Slama Amine,Moustachir rentabilité,2026-01-11,2026-04-01,2026-04-01,80,1,2.6,Clôturée,30667,0.768,Bon
+MIS0112,CLI026,Slama Amine,Moustachir rentabilité,2026-03-17,2026-04-02,2026-04-04,18,0,2.6,Clôturée,30667,0.468,Critique
+MIS0113,CLI026,Slama Amine,Moustachir rentabilité,2026-04-15,2026-06-18,2026-06-18,64,1,2.9,En cours,30667,0.783,Bon
+MIS0114,CLI027,Meriem louriachi,Moustachir academy,2026-05-12,2026-05-31,2026-06-12,31,0,4.5,En cours,6125,0.409,Critique
+MIS0115,CLI027,Meriem louriachi,Moustachir academy,2026-06-18,2026-08-25,2026-08-27,70,0,3.3,En cours,6125,0.349,Critique
+MIS0116,CLI027,Meriem louriachi,Moustachir academy,2026-07-24,2026-09-17,2026-09-20,58,0,4.6,En cours,6125,0.414,Critique
+MIS0117,CLI027,Meriem louriachi,Moustachir academy,2026-09-12,2026-11-13,2026-11-13,62,1,3.8,En cours,6125,0.674,Moyen
+MIS0118,CLI027,Meriem louriachi,Moustachir academy,2026-11-06,2026-11-27,2026-11-27,21,1,3.1,En cours,6125,0.639,Moyen
+MIS0119,CLI027,Meriem louriachi,Moustachir academy,2026-12-09,2026-12-29,2027-01-05,27,0,2.7,En cours,6125,0.319,Critique
+MIS0120,CLI027,Meriem louriachi,Moustachir academy,2027-01-21,2027-03-13,2027-04-01,70,0,4.6,En cours,6125,0.414,Critique
+MIS0121,CLI027,Meriem louriachi,Moustachir academy,2027-03-03,2027-03-29,2027-04-10,38,0,3.6,En cours,6125,0.364,Critique
+MIS0122,CLI028,Sadek aya,Moustachir academy,2026-01-19,2026-02-28,2026-03-04,44,0,3.9,Clôturée,17000,0.283,Critique
+MIS0123,CLI029,Adrouche,Moustachir academy,2025-07-05,2025-08-20,2025-08-29,55,0,3.4,Clôturée,13500,0.385,Critique
+MIS0124,CLI029,Adrouche,Moustachir academy,2025-08-25,2025-10-04,2025-10-22,58,0,4.8,Clôturée,13500,0.455,Critique
+MIS0125,CLI029,Adrouche,Moustachir academy,2025-10-18,2025-12-03,2025-12-03,46,1,2.5,Clôturée,13500,0.64,Moyen
+MIS0126,CLI029,Adrouche,Moustachir academy,2025-11-21,2025-12-09,2025-12-11,20,0,3.9,Clôturée,13500,0.41,Critique
+MIS0127,CLI030,Lahcene Djamel,Landing page,2026-03-07,2026-03-23,2026-03-28,21,0,2.5,Clôturée,13667,0.244,Critique
+MIS0128,CLI030,Lahcene Djamel,Landing page,2026-04-22,2026-06-24,2026-07-12,81,0,4.3,En cours,13667,0.334,Critique
+MIS0129,CLI030,Lahcene Djamel,Landing page,2026-05-19,2026-06-29,2026-07-10,52,0,5.0,En cours,13667,0.369,Critique
+MIS0130,CLI031,سالم عبد الروؤف,Landing page,2026-02-27,2026-05-15,2026-05-15,77,1,4.9,Clôturée,141000,0.787,Bon
+MIS0131,CLI032,Ahmed Chereti,Landing page,2026-02-18,2026-04-09,2026-04-09,50,1,2.6,Clôturée,14000,0.627,Moyen
+MIS0132,CLI032,Ahmed Chereti,Landing page,2026-04-07,2026-06-27,2026-07-05,89,0,4.3,En cours,14000,0.412,Critique
+MIS0133,CLI032,Ahmed Chereti,Landing page,2026-05-26,2026-08-07,2026-08-25,91,0,2.7,En cours,14000,0.332,Critique
+MIS0134,CLI032,Ahmed Chereti,Landing page,2026-07-02,2026-09-19,2026-09-19,79,1,4.1,En cours,14000,0.702,Bon
+MIS0135,CLI033,DEUX FRÈRES,Landing page,2026-02-26,2026-03-22,2026-04-04,37,0,3.9,Clôturée,125000,0.39,Critique
+MIS0136,CLI034,????? ??????,Landing page,2026-02-28,2026-03-31,2026-04-02,33,0,3.2,Clôturée,36750,0.45,Critique
+MIS0137,CLI034,????? ??????,Landing page,2026-04-28,2026-06-22,2026-07-12,75,0,3.5,En cours,36750,0.465,Critique
+MIS0138,CLI034,????? ??????,Landing page,2026-06-11,2026-08-06,2026-08-11,61,0,3.6,En cours,36750,0.47,Critique
+MIS0139,CLI034,????? ??????,Landing page,2026-07-07,2026-07-31,2026-08-01,25,0,2.8,En cours,36750,0.43,Critique
+MIS0140,CLI035,abdelhamid,Landing page,2026-03-14,2026-06-11,2026-06-11,89,1,2.9,En cours,23000,0.621,Moyen
+MIS0141,CLI035,abdelhamid,Landing page,2026-04-09,2026-06-20,2026-06-29,81,0,3.3,En cours,23000,0.341,Critique
+MIS0142,CLI035,abdelhamid,Landing page,2026-05-22,2026-08-13,2026-08-19,89,0,4.9,En cours,23000,0.421,Critique
+MIS0143,CLI036,Abdelhalim Meghriche,Landing page,2026-02-24,2026-05-07,2026-05-11,76,0,3.7,Clôturée,31750,0.41,Critique
+MIS0144,CLI036,Abdelhalim Meghriche,Landing page,2026-05-01,2026-05-31,2026-05-31,30,1,2.9,Clôturée,31750,0.67,Moyen
+MIS0145,CLI036,Abdelhalim Meghriche,Landing page,2026-06-09,2026-08-01,2026-08-18,70,0,4.2,En cours,31750,0.435,Critique
+MIS0146,CLI036,Abdelhalim Meghriche,Landing page,2026-07-04,2026-08-15,2026-08-20,47,0,2.9,En cours,31750,0.37,Critique
+MIS0147,CLI037,حوحو حمادي,Landing page,2026-03-11,2026-04-26,2026-05-02,52,0,3.5,Clôturée,62000,0.43,Critique
+MIS0148,CLI037,حوحو حمادي,Landing page,2026-04-04,2026-05-27,2026-05-30,56,0,4.6,Clôturée,62000,0.485,Critique
+MIS0149,CLI038,Brahim Abderrahmane,Landing page,2026-02-22,2026-03-12,2026-03-19,25,0,4.6,Clôturée,27500,0.416,Critique
+MIS0150,CLI038,Brahim Abderrahmane,Landing page,2026-04-20,2026-07-14,2026-07-16,87,0,2.7,En cours,27500,0.321,Critique
+MIS0151,CLI039,Boumaza,Branding,2026-02-05,2026-03-09,2026-03-09,32,1,2.5,Clôturée,20667,0.596,Moyen
+MIS0152,CLI039,Boumaza,Branding,2026-04-14,2026-05-27,2026-05-27,43,1,3.0,Clôturée,20667,0.621,Moyen
+MIS0153,CLI039,Boumaza,Branding,2026-05-15,2026-07-16,2026-08-01,78,0,4.1,En cours,20667,0.376,Critique
+MIS0154,CLI040,Djamale Eddine,Branding,2026-02-22,2026-03-19,2026-04-01,38,0,4.0,Clôturée,61500,0.476,Critique
+MIS0155,CLI040,Djamale Eddine,Branding,2026-04-17,2026-05-11,2026-05-11,24,1,5.0,Clôturée,61500,0.826,Bon
+MIS0156,CLI041,Achourbelaout,Branding,2026-02-08,2026-04-20,2026-05-10,91,0,2.8,Clôturée,97000,0.368,Critique
+MIS0157,CLI042,Rajab,Branding,2026-03-01,2026-04-27,2026-04-27,57,1,2.6,Clôturée,68500,0.715,Bon
+MIS0158,CLI042,Rajab,Branding,2026-04-01,2026-04-22,2026-04-22,21,1,4.8,Clôturée,68500,0.825,Bon
+MIS0159,CLI043,Oum,Branding,2026-02-14,2026-04-20,2026-04-30,75,0,2.6,Clôturée,12333,0.234,Critique
+MIS0160,CLI043,Oum,Branding,2026-04-08,2026-06-16,2026-06-16,69,1,3.4,En cours,12333,0.574,Moyen
+MIS0161,CLI043,Oum,Branding,2026-05-31,2026-07-08,2026-07-11,41,0,3.2,En cours,12333,0.264,Critique
+MIS0162,CLI044,Zeghba,Branding,2026-03-01,2026-04-04,2026-04-04,34,1,4.0,Clôturée,98000,0.727,Bon
+MIS0163,CLI045,Guemmou,Branding,2026-02-19,2026-04-06,2026-04-21,61,0,3.2,Clôturée,10667,0.297,Critique
+MIS0164,CLI045,Guemmou,Branding,2026-03-30,2026-06-23,2026-07-03,95,0,2.7,En cours,10667,0.272,Critique
+MIS0165,CLI045,Guemmou,Branding,2026-05-09,2026-07-12,2026-07-12,64,1,3.5,En cours,10667,0.612,Moyen
+MIS0166,CLI046,حسين عاشوري,Branding,2026-02-20,2026-05-13,2026-05-15,84,0,4.1,Clôturée,97000,0.424,Critique
+MIS0167,CLI047,Ahmed,Branding,2026-02-25,2026-05-20,2026-06-09,104,0,2.5,En cours,10000,0.293,Critique
+MIS0168,CLI047,Ahmed,Branding,2026-03-29,2026-05-28,2026-06-07,70,0,3.9,En cours,10000,0.363,Critique
+MIS0169,CLI047,Ahmed,Branding,2026-05-16,2026-07-14,2026-07-27,72,0,3.8,En cours,10000,0.358,Critique
+MIS0170,CLI047,Ahmed,Branding,2026-06-27,2026-08-15,2026-08-15,49,1,2.6,En cours,10000,0.598,Moyen
+MIS0171,CLI048,Said,Branding,2026-02-19,2026-04-03,2026-04-03,43,1,4.7,Clôturée,113000,0.78,Bon
+MIS0172,CLI049,Cherif,Branding,2026-02-24,2026-04-15,2026-04-15,50,1,4.5,Clôturée,9250,0.652,Moyen
+MIS0173,CLI049,Cherif,Branding,2026-04-01,2026-06-22,2026-06-28,88,0,4.4,En cours,9250,0.347,Critique
+MIS0174,CLI049,Cherif,Branding,2026-05-08,2026-06-12,2026-06-12,35,1,3.1,En cours,9250,0.582,Moyen
+MIS0175,CLI049,Cherif,Branding,2026-06-22,2026-08-10,2026-08-22,61,0,4.5,En cours,9250,0.352,Critique
+MIS0176,CLI050,عبدالله,Branding,2026-03-01,2026-03-23,2026-04-11,41,0,5.0,Clôturée,34000,0.483,Critique
+MIS0177,CLI050,عبدالله,Branding,2026-03-24,2026-06-20,2026-07-10,108,0,3.5,En cours,34000,0.408,Critique
+MIS0178,CLI050,عبدالله,Branding,2026-05-30,2026-07-06,2026-07-06,37,1,3.1,En cours,34000,0.688,Moyen
+MIS0179,CLI051,محمد,Branding,2026-02-10,2026-04-11,2026-04-24,73,0,2.6,Clôturée,16000,0.291,Critique
+MIS0180,CLI051,محمد,Branding,2026-04-08,2026-06-07,2026-06-20,73,0,3.9,En cours,16000,0.356,Critique
+MIS0181,CLI051,محمد,Branding,2026-05-19,2026-06-27,2026-07-17,59,0,4.7,En cours,16000,0.396,Critique
+MIS0182,CLI051,محمد,Branding,2026-06-30,2026-09-22,2026-09-26,88,0,2.9,En cours,16000,0.306,Critique
+MIS0183,CLI052,Djilali,Branding,2026-02-01,2026-02-27,2026-02-27,26,1,3.1,Clôturée,74000,0.734,Bon
+MIS0184,CLI052,Djilali,Branding,2026-03-24,2026-04-10,2026-04-21,28,0,3.7,Clôturée,74000,0.464,Critique
+MIS0185,CLI053,Toufik,Branding,2026-02-09,2026-03-21,2026-04-10,60,0,2.8,Clôturée,37000,0.4,Critique
+MIS0186,CLI053,Toufik,Branding,2026-04-07,2026-05-14,2026-06-03,57,0,4.6,En cours,37000,0.49,Critique
+MIS0187,CLI053,Toufik,Branding,2026-05-10,2026-06-01,2026-06-01,22,1,2.9,En cours,37000,0.705,Bon
+MIS0188,CLI053,Toufik,Branding,2026-07-06,2026-08-08,2026-08-27,52,0,2.8,En cours,37000,0.4,Critique
+MIS0189,CLI054,Baya,Branding,2026-02-14,2026-04-16,2026-04-16,61,1,3.4,Clôturée,26333,0.669,Moyen
+MIS0190,CLI054,Baya,Branding,2026-04-14,2026-06-18,2026-07-01,78,0,2.8,En cours,26333,0.339,Critique
+MIS0191,CLI054,Baya,Branding,2026-05-08,2026-07-03,2026-07-03,56,1,4.9,En cours,26333,0.744,Bon
+MIS0192,CLI055,Djillali,Branding,2026-02-21,2026-05-02,2026-05-22,90,0,4.1,Clôturée,12000,0.336,Critique
+MIS0193,CLI055,Djillali,Branding,2026-03-30,2026-05-24,2026-05-24,55,1,4.3,Clôturée,12000,0.646,Moyen
+MIS0194,CLI055,Djillali,Branding,2026-05-16,2026-07-15,2026-07-17,62,0,4.2,En cours,12000,0.341,Critique
+MIS0195,CLI056,تاج الدين,Dev website,2026-02-27,2026-04-05,2026-04-12,44,0,3.3,Clôturée,32250,0.412,Critique
+MIS0196,CLI056,تاج الدين,Dev website,2026-04-09,2026-05-31,2026-05-31,52,1,2.9,Clôturée,32250,0.692,Moyen
+MIS0197,CLI056,تاج الدين,Dev website,2026-05-02,2026-07-29,2026-08-05,95,0,4.6,En cours,32250,0.477,Critique
+MIS0198,CLI056,تاج الدين,Dev website,2026-07-10,2026-10-05,2026-10-05,87,1,3.0,En cours,32250,0.697,Moyen
+MIS0199,CLI057,Badaoui Fa,Dev website,2026-02-11,2026-03-26,2026-04-10,58,0,3.9,Clôturée,21250,0.391,Critique
+MIS0200,CLI057,Badaoui Fa,Dev website,2026-04-16,2026-07-03,2026-07-03,78,1,3.3,En cours,21250,0.661,Moyen
+MIS0201,CLI057,Badaoui Fa,Dev website,2026-05-04,2026-06-18,2026-06-24,51,0,5.0,En cours,21250,0.446,Critique
+MIS0202,CLI057,Badaoui Fa,Dev website,2026-06-21,2026-07-17,2026-08-03,43,0,4.2,En cours,21250,0.406,Critique
+MIS0203,CLI058,Hemama Djerdi,Dev website,2026-02-24,2026-04-22,2026-05-01,66,0,2.5,Clôturée,60500,0.361,Critique
+MIS0204,CLI058,Hemama Djerdi,Dev website,2026-03-24,2026-05-09,2026-05-26,63,0,2.7,Clôturée,60500,0.371,Critique
+MIS0205,CLI059,Hichem Bouali,Dev website,2026-02-09,2026-03-09,2026-03-27,46,0,2.5,Clôturée,17500,0.332,Critique
+MIS0206,CLI059,Hichem Bouali,Dev website,2026-03-30,2026-06-09,2026-06-27,89,0,3.5,En cours,17500,0.382,Critique
+MIS0207,CLI059,Hichem Bouali,Dev website,2026-05-07,2026-07-13,2026-07-23,77,0,4.7,En cours,17500,0.442,Critique
+MIS0208,CLI059,Hichem Bouali,Dev website,2026-06-27,2026-09-19,2026-09-26,91,0,2.8,En cours,17500,0.347,Critique
+MIS0209,CLI060,hichem,Dev website,2026-02-16,2026-05-15,2026-05-30,103,0,4.4,Clôturée,46000,0.342,Critique
+MIS0210,CLI061,Hamsi Smail,Dev website,2026-02-08,2026-03-15,2026-03-24,44,0,2.7,Clôturée,41000,0.29,Critique
+MIS0211,CLI062,Mestoui Yacine,Dev website,2026-02-28,2026-03-19,2026-03-23,23,0,2.6,Clôturée,67000,0.298,Critique
+MIS0212,CLI063,Memiche reda,Dev website,2026-02-08,2026-03-08,2026-03-08,28,1,3.4,Clôturée,58500,0.698,Moyen
+MIS0213,CLI063,Memiche reda,Dev website,2026-04-14,2026-06-16,2026-06-16,63,1,4.3,En cours,58500,0.743,Bon
+MIS0214,CLI064,Ome Fateh,Dev website,2026-02-17,2026-03-15,2026-03-20,31,0,4.0,Clôturée,42500,0.401,Critique
+MIS0215,CLI064,Ome Fateh,Dev website,2026-04-05,2026-06-20,2026-07-07,93,0,2.6,En cours,42500,0.331,Critique
+MIS0216,CLI065,Benmohkar Hame,Dev website,2026-03-02,2026-04-07,2026-04-21,50,0,4.7,Clôturée,26500,0.436,Critique
+MIS0217,CLI065,Benmohkar Hame,Dev website,2026-03-22,2026-04-12,2026-04-12,21,1,3.3,Clôturée,26500,0.666,Moyen
+MIS0218,CLI065,Benmohkar Hame,Dev website,2026-05-07,2026-07-13,2026-07-30,84,0,3.9,En cours,26500,0.396,Critique
+MIS0219,CLI065,Benmohkar Hame,Dev website,2026-07-14,2026-10-06,2026-10-09,87,0,4.2,En cours,26500,0.411,Critique
+MIS0220,CLI066,Hamoud Boualem?,Dev website,2026-02-09,2026-03-26,2026-03-26,45,1,2.6,Clôturée,45667,0.65,Moyen
+MIS0221,CLI066,Hamoud Boualem?,Dev website,2026-04-04,2026-06-28,2026-07-08,95,0,2.9,En cours,45667,0.365,Critique
+MIS0222,CLI066,Hamoud Boualem?,Dev website,2026-05-12,2026-05-27,2026-06-04,23,0,2.7,En cours,45667,0.355,Critique
+MIS0223,CLI067,أم محمد,Dev website,2026-02-26,2026-05-13,2026-05-14,77,0,2.7,Clôturée,34000,0.302,Critique
+MIS0224,CLI067,أم محمد,Dev website,2026-03-23,2026-04-28,2026-05-13,51,0,3.2,Clôturée,34000,0.327,Critique
+MIS0225,CLI068,Bettayeb Abdelkader,Dev website,2026-02-01,2026-04-17,2026-04-17,75,1,3.3,Clôturée,17500,0.651,Moyen
+MIS0226,CLI068,Bettayeb Abdelkader,Dev website,2026-03-28,2026-06-11,2026-06-21,85,0,4.7,En cours,17500,0.421,Critique
+MIS0227,CLI068,Bettayeb Abdelkader,Dev website,2026-05-08,2026-06-03,2026-06-18,41,0,3.9,En cours,17500,0.381,Critique
+MIS0228,CLI068,Bettayeb Abdelkader,Dev website,2026-06-19,2026-08-20,2026-08-27,69,0,3.4,En cours,17500,0.356,Critique
+MIS0229,CLI069,Touni Talbi,Dev website,2026-02-13,2026-03-05,2026-03-08,23,0,3.6,Clôturée,16250,0.393,Critique
+MIS0230,CLI069,Touni Talbi,Dev website,2026-03-24,2026-05-06,2026-05-09,46,0,3.9,Clôturée,16250,0.408,Critique
+MIS0231,CLI069,Touni Talbi,Dev website,2026-05-04,2026-05-31,2026-05-31,27,1,4.2,Clôturée,16250,0.723,Bon
+MIS0232,CLI069,Touni Talbi,Dev website,2026-07-09,2026-10-01,2026-10-09,92,0,4.9,En cours,16250,0.458,Critique
+MIS0233,CLI070,Hadjab Mohamed,Dev website,2026-02-17,2026-04-02,2026-04-14,56,0,2.7,Clôturée,58500,0.35,Critique
+MIS0234,CLI070,Hadjab Mohamed,Dev website,2026-03-28,2026-06-17,2026-06-25,89,0,4.9,En cours,58500,0.46,Critique
+MIS0235,CLI071,saadi salim,Dev website,2026-02-20,2026-05-06,2026-05-19,88,0,4.7,Clôturée,45333,0.533,Moyen
+MIS0236,CLI071,saadi salim,Dev website,2026-03-31,2026-05-23,2026-05-23,53,1,3.5,Clôturée,45333,0.773,Bon
+MIS0237,CLI071,saadi salim,Dev website,2026-05-27,2026-06-15,2026-06-26,30,0,3.9,En cours,45333,0.493,Critique
+MIS0238,CLI072,Nawel Miadi,Dev website,2026-02-15,2026-05-14,2026-05-30,104,0,5.0,Clôturée,20000,0.442,Critique
+MIS0239,CLI072,Nawel Miadi,Dev website,2026-03-20,2026-04-19,2026-05-08,49,0,3.6,Clôturée,20000,0.372,Critique
+MIS0240,CLI072,Nawel Miadi,Dev website,2026-05-30,2026-07-05,2026-07-06,37,0,4.5,En cours,20000,0.417,Critique
+MIS0241,CLI073,Ben El Kaid,Dev website,2026-02-02,2026-02-22,2026-03-02,28,0,2.7,Clôturée,26000,0.395,Critique
+MIS0242,CLI073,Ben El Kaid,Dev website,2026-04-05,2026-06-14,2026-06-15,71,0,5.0,En cours,26000,0.51,Moyen
+MIS0243,CLI073,Ben El Kaid,Dev website,2026-05-19,2026-06-21,2026-07-05,47,0,3.1,En cours,26000,0.415,Critique
+MIS0244,CLI073,Ben El Kaid,Dev website,2026-07-12,2026-08-04,2026-08-04,23,1,3.5,En cours,26000,0.735,Bon
+MIS0245,CLI074,Papito Kada Ameur,Dev website,2026-02-10,2026-05-06,2026-05-11,90,0,4.6,Clôturée,39667,0.504,Moyen
+MIS0246,CLI074,Papito Kada Ameur,Dev website,2026-03-31,2026-06-12,2026-06-12,73,1,4.5,En cours,39667,0.799,Bon
+MIS0247,CLI074,Papito Kada Ameur,Dev website,2026-05-18,2026-08-16,2026-08-27,101,0,4.5,En cours,39667,0.499,Critique
+MIS0248,CLI075,ouassini kerdouci,Dev website,2026-02-01,2026-04-10,2026-04-10,68,1,2.9,Clôturée,17000,0.559,Moyen
+MIS0249,CLI075,ouassini kerdouci,Dev website,2026-04-02,2026-06-30,2026-07-19,108,0,4.9,En cours,17000,0.359,Critique
+MIS0250,CLI075,ouassini kerdouci,Dev website,2026-05-02,2026-05-30,2026-06-12,41,0,4.4,En cours,17000,0.334,Critique
+MIS0251,CLI076,Khadidja Nouar,Dev website,2026-02-23,2026-04-15,2026-04-27,63,0,4.7,Clôturée,43667,0.528,Moyen
+MIS0252,CLI076,Khadidja Nouar,Dev website,2026-04-12,2026-06-18,2026-06-21,70,0,3.5,En cours,43667,0.468,Critique
+MIS0253,CLI076,Khadidja Nouar,Dev website,2026-05-14,2026-08-10,2026-08-24,102,0,3.7,En cours,43667,0.478,Critique
+MIS0254,CLI077,السلام عليكم,Dev website,2026-02-03,2026-03-25,2026-04-01,57,0,2.9,Clôturée,43500,0.329,Critique
+MIS0255,CLI077,السلام عليكم,Dev website,2026-04-03,2026-06-08,2026-06-08,66,1,3.5,En cours,43500,0.659,Moyen
+MIS0256,CLI078,Aouina Mohamed,Dev website,2026-02-26,2026-04-24,2026-05-11,74,0,3.1,Clôturée,11000,0.317,Critique
+MIS0257,CLI078,Aouina Mohamed,Dev website,2026-04-07,2026-06-21,2026-06-24,78,0,4.7,En cours,11000,0.397,Critique
+MIS0258,CLI078,Aouina Mohamed,Dev website,2026-04-29,2026-06-26,2026-07-16,78,0,3.3,En cours,11000,0.327,Critique
+MIS0259,CLI079,Rekia Atig,Dev website,2026-02-06,2026-04-24,2026-05-11,94,0,4.2,Clôturée,37000,0.375,Critique
+MIS0260,CLI079,Rekia Atig,Dev website,2026-04-11,2026-05-25,2026-05-25,44,1,3.3,Clôturée,37000,0.63,Moyen
+MIS0261,CLI080,ابو يحي,Dev website,2026-02-21,2026-05-03,2026-05-22,90,0,4.6,Clôturée,86000,0.428,Critique
+MIS0262,CLI081,خديجة الحاج عيسى,Dev website,2026-02-03,2026-04-12,2026-04-26,82,0,4.1,Clôturée,32000,0.282,Critique
+MIS0263,CLI082,Ahmed Toumia,Dev website,2026-02-01,2026-04-13,2026-04-14,72,0,4.8,Clôturée,48000,0.443,Critique
+MIS0264,CLI082,Ahmed Toumia,Dev website,2026-03-25,2026-06-10,2026-06-29,96,0,3.8,En cours,48000,0.393,Critique
+MIS0265,CLI083,Makhloufi Makhloufi,Dev website,2026-02-05,2026-02-27,2026-03-10,33,0,4.5,Clôturée,27500,0.475,Critique
+MIS0266,CLI083,Makhloufi Makhloufi,Dev website,2026-03-13,2026-05-06,2026-05-23,71,0,3.8,Clôturée,27500,0.44,Critique
+MIS0267,CLI083,Makhloufi Makhloufi,Dev website,2026-04-29,2026-07-20,2026-08-02,95,0,2.6,En cours,27500,0.38,Critique
+MIS0268,CLI083,Makhloufi Makhloufi,Dev website,2026-06-15,2026-07-25,2026-07-25,40,1,3.1,En cours,27500,0.705,Bon
+MIS0269,CLI084,Mahamed HK,Dev website,2026-02-08,2026-03-01,2026-03-07,27,0,4.3,Clôturée,43500,0.381,Critique
+MIS0270,CLI084,Mahamed HK,Dev website,2026-03-19,2026-05-20,2026-05-29,71,0,3.8,Clôturée,43500,0.356,Critique
